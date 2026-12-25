@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="HealthForecast AI - Infosys Internship Capstone">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050A14"/>
+      <stop offset="50%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="gCyan" cx="18%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gIndigo" cx="85%" cy="72%" r="48%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.1"/>
+      <stop offset="40%" stop-color="#22D3EE" stop-opacity="0.95"/>
+      <stop offset="75%" stop-color="#34D399" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.2"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="300" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="300" fill="url(#bg)"/>
+    <rect width="1200" height="300" fill="url(#grid)"/>
+    <rect width="1200" height="300" fill="url(#gCyan)"/>
+    <rect width="1200" height="300" fill="url(#gIndigo)"/>
+    <rect width="1200" height="3" fill="url(#topBar)"/>
+
+    <!-- Subtle glowing ECG pulse line across right background -->
+    <polyline points="690,152 760,152 785,152 802,118 818,196 838,76 858,218 876,136 894,152 945,152 965,126 985,152 1030,152 1046,110 1062,188 1078,152 1150,152"
+              fill="none" stroke="url(#pulseGrad)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="838" cy="76" r="5" fill="#22D3EE" fill-opacity="0.9"/>
+    <circle cx="838" cy="76" r="12" fill="#22D3EE" fill-opacity="0.18"/>
+    <circle cx="1046" cy="110" r="4" fill="#34D399" fill-opacity="0.9"/>
+
+    <!-- Eyebrow pill -->
+    <g transform="translate(60, 48)">
+      <rect width="268" height="28" rx="14" fill="#06B6D4" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1"/>
+      <circle cx="16" cy="14" r="4" fill="#22D3EE"/>
+      <text x="29" y="18" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#67E8F9">INFOSYS INTERNSHIP CAPSTONE</text>
+    </g>
+
+    <!-- Title -->
+    <text x="60" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.2" fill="#F8FAFC">HealthForecast AI</text>
+
+    <!-- Subtitle -->
+    <text x="60" y="176" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="400" fill="#CBD5E1">30-Day Hospital Readmission Prediction &amp; 3D Spatial Clinical Digital Twin</text>
+
+    <!-- Stack chips -->
+    <g transform="translate(60, 214)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#E2E8F0">
+      <rect x="0" y="0" width="96" height="30" rx="8" fill="#1E293B" fill-opacity="0.82" stroke="#334155"/>
+      <text x="48" y="19" text-anchor="middle">Three.js</text>
+
+      <rect x="108" y="0" width="122" height="30" rx="8" fill="#1E293B" fill-opacity="0.82" stroke="#334155"/>
+      <text x="169" y="19" text-anchor="middle">React + Vite</text>
+
+      <rect x="242" y="0" width="96" height="30" rx="8" fill="#1E293B" fill-opacity="0.82" stroke="#334155"/>
+      <text x="290" y="19" text-anchor="middle">FastAPI</text>
+
+      <rect x="350" y="0" width="126" height="30" rx="8" fill="#1E293B" fill-opacity="0.82" stroke="#334155"/>
+      <text x="413" y="19" text-anchor="middle">Scikit-learn</text>
+
+      <rect x="488" y="0" width="138" height="30" rx="8" fill="#1E293B" fill-opacity="0.82" stroke="#334155"/>
+      <text x="557" y="19" text-anchor="middle">Docker Compose</text>
+    </g>
+
+    <!-- Right bottom caption -->
+    <text x="1140" y="256" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#64748B">4 Roles · 4 3D Engines · JWT RBAC · Multi-Model ML</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="17.5" fill="none" stroke="#1E293B"/>
+</svg>
