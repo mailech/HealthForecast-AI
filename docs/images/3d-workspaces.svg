@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Four Role-Based Three.js 3D Workspaces">
+  <rect width="1200" height="420" rx="16" fill="#0B1120" stroke="#1E293B"/>
+  <text x="44" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">4 Role-Based Interactive Three.js 3D Workspaces</text>
+  <text x="1156" y="42" text-anchor="end" font-family="ui-monospace, monospace" font-size="11.5" fill="#64748B">frontend/src/components/three/</text>
+
+  <!-- Card 1: Doctor -->
+  <g transform="translate(44, 68)">
+    <rect width="540" height="154" rx="12" fill="#111827" stroke="#06B6D4" stroke-opacity="0.6" stroke-width="1.2"/>
+    <!-- Icon visual: stylized wireframe body + organ dots -->
+    <g transform="translate(26, 20)">
+      <rect width="114" height="114" rx="10" fill="#0B1120" stroke="#1E293B"/>
+      <circle cx="57" cy="24" r="10" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
+      <rect x="40" y="38" width="34" height="42" rx="10" fill="none" stroke="#22D3EE" stroke-width="1.5"/>
+      <line x1="40" y1="46" x2="26" y2="74" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="74" y1="46" x2="88" y2="74" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="49" y1="80" x2="45" y2="104" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
+      <line x1="65" y1="80" x2="69" y2="104" stroke="#22D3EE" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="52" cy="52" r="3.5" fill="#F43F5E"/>
+      <circle cx="62" cy="60" r="3" fill="#F59E0B"/>
+      <circle cx="57" cy="70" r="3" fill="#10B981"/>
+      <line x1="18" y1="57" x2="96" y2="57" stroke="#22D3EE" stroke-opacity="0.35" stroke-dasharray="4 3"/>
+    </g>
+    <text x="162" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Doctor / Physician</text>
+    <text x="162" y="64" font-family="ui-monospace, monospace" font-size="11.5" fill="#67E8F9">PatientBodyTwin3D.jsx</text>
+    <text x="162" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• 360° holographic twin with Cyan / Amber / Crimson aura</text>
+    <text x="162" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Clickable organ nodes (Heart, Pancreas, Kidneys, Lungs, Brain)</text>
+    <text x="162" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Live "What-If" sliders &amp; printable discharge report</text>
+  </g>
+
+  <!-- Card 2: Hospital Admin -->
+  <g transform="translate(616, 68)">
+    <rect width="540" height="154" rx="12" fill="#111827" stroke="#10B981" stroke-opacity="0.6" stroke-width="1.2"/>
+    <!-- Icon visual: 4x4 smart ward beds -->
+    <g transform="translate(26, 20)">
+      <rect width="114" height="114" rx="10" fill="#0B1120" stroke="#1E293B"/>
+      <g transform="translate(17, 17)">
+        <rect x="0" y="0" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+        <rect x="22" y="0" width="16" height="16" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+        <rect x="44" y="0" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+        <rect x="66" y="0" width="16" height="16" rx="4" fill="#F43F5E" fill-opacity="0.9"/>
+        <rect x="0" y="22" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+        <rect x="22" y="22" width="16" height="16" rx="4" fill="#F43F5E" fill-opacity="0.9"/>
+        <rect x="44" y="22" width="16" height="16" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+        <rect x="66" y="22" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+        <rect x="0" y="44" width="16" height="16" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+        <rect x="22" y="44" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+        <rect x="44" y="44" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+        <rect x="66" y="44" width="16" height="16" rx="4" fill="#F59E0B" fill-opacity="0.85"/>
+        <rect x="0" y="66" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+        <rect x="22" y="66" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+        <rect x="44" y="66" width="16" height="16" rx="4" fill="#F43F5E" fill-opacity="0.9"/>
+        <rect x="66" y="66" width="16" height="16" rx="4" fill="#10B981" fill-opacity="0.85"/>
+      </g>
+    </g>
+    <text x="162" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Hospital Administrator</text>
+    <text x="162" y="64" font-family="ui-monospace, monospace" font-size="11.5" fill="#6EE7B7">HospitalWard3D.jsx</text>
+    <text x="162" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Isometric 16-bed smart ward with color-coded risk halos</text>
+    <text x="162" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Real-time intake &amp; transfer particle flow across wings</text>
+    <text x="162" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• 30-day readmission KPIs, cost savings &amp; unit metrics</text>
+  </g>
+
+  <!-- Card 3: Researcher -->
+  <g transform="translate(44, 240)">
+    <rect width="540" height="154" rx="12" fill="#111827" stroke="#818CF8" stroke-opacity="0.6" stroke-width="1.2"/>
+    <!-- Icon visual: 3D scatter constellation -->
+    <g transform="translate(26, 20)">
+      <rect width="114" height="114" rx="10" fill="#0B1120" stroke="#1E293B"/>
+      <line x1="22" y1="82" x2="48" y2="34" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1.2"/>
+      <line x1="48" y1="34" x2="86" y2="48" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1.2"/>
+      <line x1="86" y1="48" x2="68" y2="88" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1.2"/>
+      <line x1="22" y1="82" x2="68" y2="88" stroke="#6366F1" stroke-opacity="0.55" stroke-width="1.2"/>
+      <line x1="48" y1="34" x2="68" y2="88" stroke="#22D3EE" stroke-opacity="0.4" stroke-width="1.1"/>
+      <circle cx="22" cy="82" r="4" fill="#38BDF8"/>
+      <circle cx="48" cy="34" r="5" fill="#F43F5E"/>
+      <circle cx="86" cy="48" r="4.5" fill="#818CF8"/>
+      <circle cx="68" cy="88" r="3.5" fill="#34D399"/>
+      <circle cx="36" cy="54" r="2.5" fill="#F59E0B"/>
+      <circle cx="72" cy="24" r="2.5" fill="#A5B4FC"/>
+      <circle cx="94" cy="78" r="3" fill="#22D3EE"/>
+      <circle cx="28" cy="28" r="2" fill="#64748B"/>
+    </g>
+    <text x="162" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Healthcare Researcher</text>
+    <text x="162" y="64" font-family="ui-monospace, monospace" font-size="11.5" fill="#A5B4FC">CohortConstellation3D.jsx</text>
+    <text x="162" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• 400+ de-identified encounters mapped across X, Y, Z axes</text>
+    <text x="162" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Cluster filters (High-Risk, HbA1c &gt; 8%, Rapid Recovery)</text>
+    <text x="162" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Treatment comparison charts &amp; CSV/JSON export</text>
+  </g>
+
+  <!-- Card 4: System Admin -->
+  <g transform="translate(616, 240)">
+    <rect width="540" height="154" rx="12" fill="#111827" stroke="#A78BFA" stroke-opacity="0.6" stroke-width="1.2"/>
+    <!-- Icon visual: layered neural matrix -->
+    <g transform="translate(26, 20)">
+      <rect width="114" height="114" rx="10" fill="#0B1120" stroke="#1E293B"/>
+      <g stroke="#818CF8" stroke-opacity="0.45" stroke-width="1">
+        <line x1="22" y1="28" x2="57" y2="24"/><line x1="22" y1="28" x2="57" y2="57"/><line x1="22" y1="57" x2="57" y2="24"/>
+        <line x1="22" y1="57" x2="57" y2="57"/><line x1="22" y1="57" x2="57" y2="90"/><line x1="22" y1="86" x2="57" y2="57"/>
+        <line x1="22" y1="86" x2="57" y2="90"/><line x1="57" y1="24" x2="92" y2="57"/><line x1="57" y1="57" x2="92" y2="57"/>
+        <line x1="57" y1="90" x2="92" y2="57"/>
+      </g>
+      <circle cx="22" cy="28" r="5" fill="#38BDF8"/>
+      <circle cx="22" cy="57" r="5" fill="#38BDF8"/>
+      <circle cx="22" cy="86" r="5" fill="#38BDF8"/>
+      <circle cx="57" cy="24" r="5.5" fill="#818CF8"/>
+      <circle cx="57" cy="57" r="5.5" fill="#A78BFA"/>
+      <circle cx="57" cy="90" r="5.5" fill="#818CF8"/>
+      <circle cx="92" cy="57" r="7" fill="#34D399"/>
+    </g>
+    <text x="162" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">System Administrator</text>
+    <text x="162" y="64" font-family="ui-monospace, monospace" font-size="11.5" fill="#C4B5FD">NeuralNetwork3D.jsx</text>
+    <text x="162" y="90" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Animated 3D neural decision matrix with signal pulses</text>
+    <text x="162" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• Multi-model ROC-AUC benchmarks &amp; 1-click retraining</text>
+    <text x="162" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#CBD5E1">• RBAC user management &amp; immutable audit logs</text>
+  </g>
+</svg>
