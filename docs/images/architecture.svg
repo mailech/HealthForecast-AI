@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="HealthForecast AI System Architecture">
+  <defs>
+    <linearGradient id="bgA" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#22D3EE"/>
+    </marker>
+    <marker id="arrIndigo" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#818CF8"/>
+    </marker>
+    <marker id="arrGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#34D399"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="380" rx="16" fill="url(#bgA)" stroke="#1E293B"/>
+
+  <!-- Header -->
+  <text x="44" y="42" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F8FAFC">System Architecture &amp; Docker Compose Topology</text>
+  <text x="1156" y="42" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748B">docker compose up --build</text>
+
+  <!-- Docker bridge outer boundary -->
+  <rect x="272" y="68" width="886" height="274" rx="14" fill="#0F172A" fill-opacity="0.55" stroke="#334155" stroke-dasharray="7 5" stroke-width="1.5"/>
+  <text x="292" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#67E8F9">bridge network: healthforecast-net</text>
+
+  <!-- Box 1: User / Browser -->
+  <g transform="translate(42, 130)">
+    <rect width="174" height="150" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="87" y="34" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Client Browser</text>
+    <line x1="20" y1="48" x2="154" y2="48" stroke="#334155"/>
+    <text x="87" y="72" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">Doctor · Admin</text>
+    <text x="87" y="92" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">Researcher · SysAdmin</text>
+    <rect x="24" y="108" width="126" height="24" rx="6" fill="#0F172A" stroke="#334155"/>
+    <text x="87" y="124" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#7DD3FC">localhost:5173</text>
+  </g>
+
+  <!-- Arrow Browser -> Frontend -->
+  <line x1="216" y1="205" x2="294" y2="205" stroke="#22D3EE" stroke-width="2" marker-end="url(#arrCyan)"/>
+  <text x="255" y="195" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#67E8F9">HTTP</text>
+
+  <!-- Box 2: Frontend container -->
+  <g transform="translate(298, 114)">
+    <rect width="234" height="196" rx="12" fill="#1E293B" stroke="#22D3EE" stroke-width="1.2"/>
+    <rect x="0" y="0" width="234" height="32" rx="12" fill="#06B6D4" fill-opacity="0.16"/>
+    <text x="117" y="21" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#67E8F9">healthforecast-frontend</text>
+    <text x="117" y="58" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">Nginx + Static Bundle</text>
+    <text x="117" y="80" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.8" fill="#CBD5E1">React · Vite · Tailwind CSS</text>
+    <text x="117" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.8" fill="#CBD5E1">Three.js WebGL (4 3D Views)</text>
+    <text x="117" y="120" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.8" fill="#CBD5E1">Web Audio API Telemetry</text>
+    <rect x="20" y="138" width="194" height="40" rx="8" fill="#0F172A" stroke="#334155"/>
+    <text x="117" y="154" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">Multi-stage Docker build</text>
+    <text x="117" y="170" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#67E8F9">ports: 5173:80, 80:80</text>
+  </g>
+
+  <!-- Arrow Frontend -> Backend -->
+  <line x1="532" y1="205" x2="604" y2="205" stroke="#818CF8" stroke-width="2" marker-end="url(#arrIndigo)"/>
+  <text x="568" y="195" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#A5B4FC">/api</text>
+  <text x="568" y="222" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748B">JWT REST</text>
+
+  <!-- Box 3: Backend container -->
+  <g transform="translate(608, 114)">
+    <rect width="272" height="196" rx="12" fill="#1E293B" stroke="#818CF8" stroke-width="1.2"/>
+    <rect x="0" y="0" width="272" height="32" rx="12" fill="#6366F1" fill-opacity="0.18"/>
+    <text x="136" y="21" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#A5B4FC">healthforecast-backend</text>
+    <text x="136" y="58" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700" fill="#F8FAFC">FastAPI + Uvicorn (:8001)</text>
+    <g transform="translate(18, 74)" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">
+      <rect x="0" y="0" width="112" height="28" rx="6" fill="#0F172A" stroke="#334155"/>
+      <text x="56" y="18" text-anchor="middle">main.py (API)</text>
+      <rect x="124" y="0" width="112" height="28" rx="6" fill="#0F172A" stroke="#334155"/>
+      <text x="180" y="18" text-anchor="middle">auth.py (RBAC)</text>
+      <rect x="0" y="38" width="112" height="28" rx="6" fill="#0F172A" stroke="#334155"/>
+      <text x="56" y="56" text-anchor="middle">ml_engine.py</text>
+      <rect x="124" y="38" width="112" height="28" rx="6" fill="#0F172A" stroke="#334155"/>
+      <text x="180" y="56" text-anchor="middle">models.py</text>
+    </g>
+    <rect x="18" y="152" width="236" height="28" rx="6" fill="#0F172A" stroke="#334155"/>
+    <text x="136" y="170" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#A5B4FC">GET /api/health  ·  /docs (Swagger)</text>
+  </g>
+
+  <!-- Arrow Backend -> DB -->
+  <line x1="880" y1="205" x2="942" y2="205" stroke="#34D399" stroke-width="2" marker-end="url(#arrGreen)"/>
+  <text x="911" y="195" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#6EE7B7">volume</text>
+
+  <!-- Box 4: SQLite DB -->
+  <g transform="translate(946, 130)">
+    <rect width="186" height="162" rx="12" fill="#1E293B" stroke="#10B981" stroke-width="1.2"/>
+    <text x="93" y="32" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">SQLite Storage</text>
+    <text x="93" y="50" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#6EE7B7">healthforecast.db</text>
+    <line x1="20" y1="64" x2="166" y2="64" stroke="#334155"/>
+    <text x="93" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">• Users &amp; Roles</text>
+    <text x="93" y="108" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">• Patient Encounters</text>
+    <text x="93" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">• Risk Recommendations</text>
+    <text x="93" y="148" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">• Immutable Audit Logs</text>
+  </g>
+</svg>
